@@ -78,7 +78,7 @@ The final dashboard provides an interactive executive view of:
 * Clean, business-focused layout
 
 📸 Dashboard Preview:
-![Dashboard] <img width="2798" height="1558" alt="image" src="https://github.com/user-attachments/assets/beeec77f-6653-4b1f-98b0-c57189f58502" />
+<img width="2798" height="1558" alt="image" src="https://github.com/user-attachments/assets/beeec77f-6653-4b1f-98b0-c57189f58502" />
 
 
 ---
